@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#130d20">
+  <title>Dear You — A Little Love Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="grain"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Dear You home"><span class="brand-mark">♡</span> DEAR YOU</a>
+    <div class="top-actions">
+      <span class="sound-label" id="soundLabel">SOUND OFF</span>
+      <button class="sound-button" id="soundButton" type="button" aria-label="Putar atau jeda musik">♫</button>
+    </div>
+  </header>
+
+  <main class="stage">
+    <div class="story-shell">
+      <div class="story-meta">
+        <span id="chapterNumber">01 — 05</span>
+        <span class="meta-line"></span>
+        <span id="chapterName">THE BEGINNING</span>
+      </div>
+
+      <section class="chapter active" data-name="THE BEGINNING">
+        <div class="hero-layout">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="tiny-star">✦</span> A LITTLE SOMETHING FOR YOU</p>
+            <h1>Untuk seseorang<br>yang <em>istimewa.</em></h1>
+            <p class="intro">Ada pesan yang rasanya lebih indah jika disampaikan dengan cara yang sedikit berbeda. Jadi, kali ini… biarkan halaman kecil ini yang bercerita.</p>
+            <button class="button button-primary next-button" type="button">Buka cerita <span>↗</span></button>
+          </div>
+          <div class="hero-art" aria-label="Ilustrasi hati bercahaya">
+            <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+            <div class="spark spark-a">✦</div><div class="spark spark-b">✧</div>
+            <div class="glass-heart">♡</div>
+            <div class="art-caption">made with a little<br>bit of courage</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" data-name="A SMALL THOUGHT">
+        <div class="chapter-center">
+          <p class="eyebrow">01 / A SMALL THOUGHT</p>
+          <h2>Hal sederhana<br>bisa terasa <em>luar biasa.</em></h2>
+          <p class="body-copy">Mungkin bukan tentang hal-hal besar. Terkadang, sapaan sederhana, obrolan singkat, atau tawa kecil bisa membuat hari yang biasa saja terasa jauh lebih menyenangkan.</p>
+          <div class="quote-card"><span class="quote-mark">“</span><p>Some people make ordinary moments feel a little more special.</p><span class="quote-credit">A THOUGHT FROM THE HEART</span></div>
+        </div>
+      </section>
+
+      <section class="chapter" data-name="THE LITTLE THINGS">
+        <div class="chapter-center">
+          <p class="eyebrow">02 / THE LITTLE THINGS</p>
+          <h2>Small things,<br><em>sweet memories.</em></h2>
+          <p class="body-copy">Bagian ini bisa kamu isi dengan hal-hal kecil yang ingin dikenang.</p>
+          <div class="memory-grid">
+            <article class="memory-card card-one"><span class="memory-icon">☁</span><span class="memory-tag">01 — MOMENT</span><h3>Momen pertama</h3><p>Tulis cerita singkat di sini.</p></article>
+            <article class="memory-card card-two"><span class="memory-icon">✧</span><span class="memory-tag">02 — THING</span><h3>Hal yang disukai</h3><p>Tambahkan sesuatu yang berkesan.</p></article>
+            <article class="memory-card card-three"><span class="memory-icon">♡</span><span class="memory-tag">03 — WISH</span><h3>Harapan kecil</h3><p>Satu harapan baik untuk nanti.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" data-name="A NOTE FOR YOU">
+        <div class="chapter-center">
+          <p class="eyebrow">03 / A NOTE FOR YOU</p>
+          <h2>Jangan lupa<br>bahagia, <em>ya.</em></h2>
+          <div class="letter-card">
+            <div class="letter-top"><span>✦ A NOTE</span><span>♡</span></div>
+            <p>Untuk kamu, terima kasih sudah menjadi dirimu sendiri. Semoga hari-harimu dipenuhi hal baik, langkahmu dimudahkan, dan selalu ada alasan kecil untuk tersenyum.</p>
+            <p>Dan kalau suatu hari dunia terasa sedikit melelahkan, semoga kamu ingat bahwa kamu tetap layak mendapatkan hal-hal baik.</p>
+            <div class="signature">with warm thoughts, <strong>someone</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="chapter" data-name="THE END?">
+        <div class="finale">
+          <div class="finale-icon">♡</div>
+          <p class="eyebrow">04 / THE END?</p>
+          <h2>Ini bukan akhir,<br>hanya <em>halaman kecil.</em></h2>
+          <p class="body-copy">Semoga pesan sederhana ini bisa membawa sedikit senyum. Terima kasih sudah meluangkan waktu untuk membacanya.</p>
+          <button class="button button-primary" id="restartButton" type="button">Baca dari awal <span>↻</span></button>
+          <p class="tiny-footer">MADE WITH CARE · JUST FOR YOU</p>
+        </div>
+      </section>
+
+      <nav class="story-nav" aria-label="Navigasi cerita">
+        <button class="nav-arrow" id="previousButton" type="button" aria-label="Chapter sebelumnya" disabled>←</button>
+        <div class="progress-dots" id="progressDots">
+          <button class="progress-dot active" type="button" aria-label="Chapter 1"></button>
+          <button class="progress-dot" type="button" aria-label="Chapter 2"></button>
+          <button class="progress-dot" type="button" aria-label="Chapter 3"></button>
+          <button class="progress-dot" type="button" aria-label="Chapter 4"></button>
+          <button class="progress-dot" type="button" aria-label="Chapter 5"></button>
+        </div>
+        <button class="nav-arrow" id="nextButton" type="button" aria-label="Chapter selanjutnya">→</button>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer"><span>© DEAR YOU</span><span>AN INTERACTIVE LITTLE STORY <b>✦</b></span></footer>
+
+  <!-- Ganti URL_MUSIK_MP3 dengan link file MP3 langsung. Musik baru mulai setelah tombol musik ditekan. -->
+  <audio id="backgroundMusic" loop preload="none">
+    <source src="URL_MUSIK_MP3" type="audio/mpeg">
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>
